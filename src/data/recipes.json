@@ -1,0 +1,44 @@
+[
+  {
+    "id": "curry",
+    "name": "カレー",
+    "rarity": "common",
+    "requiredIngredientIds": ["carrot", "onion", "potato"],
+    "unlockText": "土の香りをまとった王道カレーが完成した。"
+  },
+  {
+    "id": "miso_soup",
+    "name": "味噌汁",
+    "rarity": "common",
+    "requiredIngredientIds": ["miso", "mushroom", "wild_greens"],
+    "unlockText": "山の恵みがしみる味噌汁が完成した。"
+  },
+  {
+    "id": "grilled_fish",
+    "name": "焼き魚",
+    "rarity": "uncommon",
+    "requiredIngredientIds": ["tuna", "salt"],
+    "unlockText": "豪快に焼いた香ばしい魚料理が完成した。"
+  },
+  {
+    "id": "seafood_hotpot",
+    "name": "海鮮鍋",
+    "rarity": "rare",
+    "requiredIngredientIds": ["shrimp", "crab", "clam", "soy_sauce"],
+    "unlockText": "海の幸が踊る鍋料理が完成した。"
+  },
+  {
+    "id": "stew",
+    "name": "シチュー",
+    "rarity": "uncommon",
+    "requiredIngredientIds": ["potato", "cabbage", "mushroom"],
+    "unlockText": "ほくほく野菜のシチューが完成した。"
+  },
+  {
+    "id": "dimensional_feast",
+    "name": "次元フルコース",
+    "rarity": "legendary",
+    "requiredIngredientIds": ["golden_truffle", "rainbow_spice", "ancient_fish"],
+    "unlockText": "伝説級の食材がそろい、次元を越えた一皿が完成した。"
+  }
+]

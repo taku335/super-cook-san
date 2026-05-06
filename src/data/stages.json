@@ -1,0 +1,46 @@
+[
+  {
+    "id": "wonder_field",
+    "name": "ふしぎな台所原っぱ",
+    "terrainTheme": "field",
+    "width": 17,
+    "height": 13,
+    "playerStart": { "x": 1, "y": 1 },
+    "tileMap": [
+      "#################",
+      "#....s.s.s.s....#",
+      "#.#s#s#s#s#s#s#.#",
+      "#..sssssssssss..#",
+      "#s#s#s#s#s#s#s#s#",
+      "#..ssss...ssss..#",
+      "#s#s#s#s#s#s#s#s#",
+      "#..sssssssssss..#",
+      "#s#s#s#s#s#s#s#s#",
+      "#..ssss...ssss..#",
+      "#.#s#s#s#s#s#s#.#",
+      "#....s.s.s.s....#",
+      "#################"
+    ],
+    "ingredientTable": [
+      { "ingredientId": "carrot", "weight": 16 },
+      { "ingredientId": "onion", "weight": 14 },
+      { "ingredientId": "potato", "weight": 14 },
+      { "ingredientId": "cabbage", "weight": 8 },
+      { "ingredientId": "mushroom", "weight": 12 },
+      { "ingredientId": "wild_greens", "weight": 7 },
+      { "ingredientId": "salt", "weight": 10 },
+      { "ingredientId": "miso", "weight": 6 },
+      { "ingredientId": "soy_sauce", "weight": 6 },
+      { "ingredientId": "shrimp", "weight": 4 },
+      { "ingredientId": "tuna", "weight": 2 },
+      { "ingredientId": "golden_truffle", "weight": 1 },
+      { "ingredientId": "rainbow_spice", "weight": 1 },
+      { "ingredientId": "ancient_fish", "weight": 1 }
+    ],
+    "animalTable": [
+      { "kind": "boar", "count": 2 },
+      { "kind": "fox", "count": 1 },
+      { "kind": "seagull", "count": 1 }
+    ]
+  }
+]

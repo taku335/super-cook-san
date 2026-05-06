@@ -1,0 +1,20 @@
+[
+  { "id": "carrot", "name": "にんじん", "category": "vegetable", "rarity": "common", "spawnWeight": 18, "tags": ["vegetable", "sweet"] },
+  { "id": "onion", "name": "玉ねぎ", "category": "vegetable", "rarity": "common", "spawnWeight": 16, "tags": ["vegetable", "aroma"] },
+  { "id": "potato", "name": "じゃがいも", "category": "vegetable", "rarity": "common", "spawnWeight": 16, "tags": ["vegetable", "starch"] },
+  { "id": "cabbage", "name": "キャベツ", "category": "vegetable", "rarity": "uncommon", "spawnWeight": 10, "tags": ["vegetable", "leaf"] },
+  { "id": "shrimp", "name": "エビ", "category": "seafood", "rarity": "uncommon", "spawnWeight": 8, "tags": ["seafood"] },
+  { "id": "crab", "name": "カニ", "category": "seafood", "rarity": "rare", "spawnWeight": 4, "tags": ["seafood"] },
+  { "id": "tuna", "name": "マグロ", "category": "seafood", "rarity": "rare", "spawnWeight": 5, "tags": ["seafood", "fish"] },
+  { "id": "clam", "name": "貝", "category": "seafood", "rarity": "uncommon", "spawnWeight": 8, "tags": ["seafood"] },
+  { "id": "mushroom", "name": "きのこ", "category": "mountain", "rarity": "common", "spawnWeight": 14, "tags": ["mountain", "umami"] },
+  { "id": "wild_greens", "name": "山菜", "category": "mountain", "rarity": "uncommon", "spawnWeight": 9, "tags": ["mountain", "leaf"] },
+  { "id": "nuts", "name": "木の実", "category": "mountain", "rarity": "uncommon", "spawnWeight": 9, "tags": ["mountain"] },
+  { "id": "salt", "name": "塩", "category": "seasoning", "rarity": "common", "spawnWeight": 12, "tags": ["seasoning"] },
+  { "id": "miso", "name": "味噌", "category": "seasoning", "rarity": "uncommon", "spawnWeight": 8, "tags": ["seasoning", "umami"] },
+  { "id": "soy_sauce", "name": "醤油", "category": "seasoning", "rarity": "uncommon", "spawnWeight": 8, "tags": ["seasoning", "umami"] },
+  { "id": "sugar", "name": "砂糖", "category": "seasoning", "rarity": "common", "spawnWeight": 11, "tags": ["seasoning", "sweet"] },
+  { "id": "golden_truffle", "name": "黄金トリュフ", "category": "rare", "rarity": "legendary", "spawnWeight": 1, "tags": ["rare", "mountain", "umami"] },
+  { "id": "rainbow_spice", "name": "虹色スパイス", "category": "rare", "rarity": "legendary", "spawnWeight": 1, "tags": ["rare", "seasoning"] },
+  { "id": "ancient_fish", "name": "古代魚", "category": "rare", "rarity": "legendary", "spawnWeight": 1, "tags": ["rare", "seafood", "fish"] }
+]
